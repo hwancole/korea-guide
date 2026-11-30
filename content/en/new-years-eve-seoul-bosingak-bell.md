@@ -2,6 +2,7 @@
 title: "New Year's Eve in Seoul: Bosingak Bell Ringing Guide"
 description: "Seoul rings in the New Year with 33 strikes of the Bosingak bell at midnight, free to watch. Times, best spots, subway changes, last trains and alternatives, as of November 2026."
 date: 2026-11-17
+updated: 2026-11-30
 key: new-years-eve-seoul-bosingak-bell
 tags: [seoul, seasonal-events, events, transport]
 cover: /images/new-years-eve-seoul-bosingak-bell.svg
@@ -10,7 +11,7 @@ coverAlt: "Illustration of the Bosingak bell pavilion at night with a large bron
 
 The biggest New Year's Eve tradition in Seoul is the **Jeya-ui Jong (제야의 종)**, the midnight ringing of the bell at **Bosingak Pavilion** in Jongno. Tens of thousands of people pack the streets to hear it, and it is broadcast live across Korea, a bit like the Times Square ball drop or Japan's *joya no kane*.
 
-> **Quick answer:** The Bosingak bell is struck **33 times at midnight** on 31 December. Watching is **free** and needs no ticket or registration. Last year's programme ran from about **10:50 PM to 12:20 AM**, with performances before and after the bell. **Jonggak Station (Line 1) does not stop** from 11 PM to 1 AM, so use City Hall, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun stations instead. Subway and many buses run until about **2 AM**. Arrive by **10 PM** if you want to see the pavilion itself, and dress for temperatures well below zero.
+> **Quick answer:** The Bosingak bell is struck **33 times at midnight** on 31 December. Watching is **free** and needs no ticket or registration. Last year's programme ran from **11 PM to 12:20 AM**, with performances before and after the bell. **Jonggak Station (Line 1) does not stop** from 11 PM to 1 AM, so use City Hall, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun stations instead. Subway and many buses run until about **2 AM**. Arrive by **10 PM** if you want to see the pavilion itself, and dress for temperatures well below zero.
 
 As of November 2026, Seoul has not yet published the plan for 31 December 2026 (it usually does so in the last week of December). The details below come from the official plan for the last event, on 31 December 2025, and the event has followed the same format for years. Check the update links at the end before you go.
 
@@ -19,7 +20,7 @@ As of November 2026, Seoul has not yet published the plan for 31 December 2026 (
 | Item | Details (last event, 31 Dec 2025) |
 |---|---|
 | Where | Bosingak Pavilion (보신각), Jongno 1-ga, at the Jonggak intersection |
-| When | 31 Dec, programme about 22:50–00:20, bell at 00:00 |
+| When | 31 Dec, programme 23:00–00:20, bell at 00:00 |
 | Bell strikes | 33 |
 | Who rings it | The Mayor of Seoul and 11 citizen representatives chosen by public nomination |
 | Cost | Free, no registration |
@@ -37,7 +38,7 @@ The number comes from the Joseon-era custom of ringing the bell 33 times at dawn
 
 Based on the last event, the evening runs like this:
 
-1. **About 10:50–11:50 PM:** stage performances in front of Bosingak, such as traditional music, pansori and a choir.
+1. **About 11:00–11:50 PM:** stage performances in front of Bosingak, such as traditional music, pansori and a choir.
 2. **About 11:55 PM:** the countdown is projected onto the pavilion roof and nearby screens, and the crowd counts down together.
 3. **Midnight:** the bell is struck 33 times, which takes several minutes. A media façade lights up the building beside the pavilion.
 4. **After midnight to about 12:20 AM:** a short concert by a popular band (Crying Nut in 2025), then the crowd disperses.
@@ -48,7 +49,7 @@ You will not see much of the bell itself unless you are near the front. Most peo
 
 - **Directly in front of Bosingak (Jonggak intersection):** the best view but the densest crowd. People start claiming spots by 9–10 PM.
 - **Along Jongno toward Gwanghwamun:** easier to move, with screens and the sound of the bell, and a quick walk to Gwanghwamun Square if you want a second countdown.
-- **Gwanghwamun Square:** Seoul held a separate countdown show here last year (about 10:50 PM to 12:30 AM), with media art projected onto Gwanghwamun Gate and eight nearby buildings plus live music. It is a good option if you want space and visuals more than the bell.
+- **Gwanghwamun Square:** Seoul held a separate countdown show here last year (about 10:50 PM to 12:30 AM), with media art projected onto Gwanghwamun Gate and nearby buildings (nine in all) plus live music. It is a good option if you want space and visuals more than the bell.
 
 Police set up one-way walking routes and crowd-control lines around the intersection. Follow staff directions, keep moving at choke points, and agree a meeting spot with your group in advance, because mobile networks can slow down at midnight. Last year, messaging apps briefly struggled right after 12 AM.
 

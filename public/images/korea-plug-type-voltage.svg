@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f1fb"/>
+      <stop offset="1" stop-color="#cfe0f3"/>
+    </linearGradient>
+    <radialGradient id="sock" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#f4f4f2"/>
+      <stop offset="1" stop-color="#d9d9d4"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- wall plate -->
+  <rect x="120" y="135" width="360" height="360" rx="36" fill="#ffffff" stroke="#b8c6d6" stroke-width="3"/>
+  <circle cx="300" cy="315" r="130" fill="url(#sock)" stroke="#a9a9a3" stroke-width="3"/>
+  <circle cx="300" cy="315" r="105" fill="#e6e6e1" stroke="#bdbdb6" stroke-width="2"/>
+  <!-- earth clips -->
+  <rect x="290" y="205" width="20" height="18" rx="3" fill="#b9b9b2"/>
+  <rect x="290" y="407" width="20" height="18" rx="3" fill="#b9b9b2"/>
+  <!-- two round holes -->
+  <circle cx="255" cy="315" r="15" fill="#3a3f47"/>
+  <circle cx="345" cy="315" r="15" fill="#3a3f47"/>
+  <text x="300" y="555" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b3a4d">Type C / F</text>
+  <!-- adapter -->
+  <g transform="translate(560 200)">
+    <rect x="0" y="0" width="170" height="210" rx="26" fill="#2f6fb5"/>
+    <rect x="22" y="26" width="126" height="70" rx="10" fill="#255c98"/>
+    <rect x="52" y="44" width="12" height="34" rx="3" fill="#0f2c4d"/>
+    <rect x="106" y="44" width="12" height="34" rx="3" fill="#0f2c4d"/>
+    <rect x="40" y="210" width="16" height="70" rx="8" fill="#c9ccd1"/>
+    <rect x="114" y="210" width="16" height="70" rx="8" fill="#c9ccd1"/>
+  </g>
+  <!-- arrow -->
+  <path d="M500 315 H545" stroke="#2b3a4d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M530 298 L550 315 L530 332" fill="none" stroke="#2b3a4d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- charger -->
+  <g transform="translate(830 170)">
+    <rect x="0" y="0" width="250" height="300" rx="30" fill="#ffffff" stroke="#b8c6d6" stroke-width="3"/>
+    <rect x="95" y="30" width="60" height="22" rx="6" fill="#3a3f47"/>
+    <text x="125" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#6b7685">INPUT</text>
+    <text x="125" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#2b3a4d">100-240V</text>
+    <text x="125" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#6b7685">50/60Hz</text>
+    <circle cx="210" cy="262" r="16" fill="#3cb371"/>
+    <path d="M202 262 L208 269 L219 255" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="955" y="555" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b3a4d">220 V · 60 Hz</text>
+</svg>

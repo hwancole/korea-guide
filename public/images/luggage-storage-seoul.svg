@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ec"/>
+      <stop offset="1" stop-color="#d5e6d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- locker bank -->
+  <g transform="translate(110 120)">
+    <rect x="0" y="0" width="390" height="380" rx="18" fill="#3d7a5a"/>
+    <g fill="#5a9c78" stroke="#2f6247" stroke-width="3">
+      <rect x="20" y="20" width="110" height="100" rx="8"/>
+      <rect x="140" y="20" width="110" height="100" rx="8"/>
+      <rect x="260" y="20" width="110" height="100" rx="8"/>
+      <rect x="20" y="130" width="110" height="100" rx="8"/>
+      <rect x="140" y="130" width="230" height="100" rx="8"/>
+      <rect x="20" y="240" width="170" height="120" rx="8"/>
+      <rect x="200" y="240" width="170" height="120" rx="8"/>
+    </g>
+    <g fill="#e9f3ec">
+      <rect x="112" y="62" width="8" height="18" rx="3"/>
+      <rect x="232" y="62" width="8" height="18" rx="3"/>
+      <rect x="352" y="62" width="8" height="18" rx="3"/>
+      <rect x="112" y="172" width="8" height="18" rx="3"/>
+      <rect x="352" y="172" width="8" height="18" rx="3"/>
+      <rect x="172" y="290" width="8" height="20" rx="3"/>
+      <rect x="352" y="290" width="8" height="20" rx="3"/>
+    </g>
+    <!-- QR -->
+    <g transform="translate(155 145)">
+      <rect width="70" height="70" fill="#fff"/>
+      <rect x="6" y="6" width="20" height="20" fill="#1f2a24"/>
+      <rect x="44" y="6" width="20" height="20" fill="#1f2a24"/>
+      <rect x="6" y="44" width="20" height="20" fill="#1f2a24"/>
+      <rect x="34" y="34" width="10" height="10" fill="#1f2a24"/>
+      <rect x="50" y="48" width="12" height="12" fill="#1f2a24"/>
+    </g>
+  </g>
+  <!-- suitcase -->
+  <g transform="translate(560 230)">
+    <rect x="45" y="-40" width="70" height="50" rx="14" fill="none" stroke="#2b3a33" stroke-width="10"/>
+    <rect x="0" y="0" width="160" height="240" rx="22" fill="#e07a3f"/>
+    <rect x="40" y="0" width="12" height="240" fill="#c4632c"/>
+    <rect x="108" y="0" width="12" height="240" fill="#c4632c"/>
+    <circle cx="30" cy="252" r="14" fill="#2b3a33"/>
+    <circle cx="130" cy="252" r="14" fill="#2b3a33"/>
+  </g>
+  <!-- arrow -->
+  <path d="M760 350 C820 300 860 300 905 320" fill="none" stroke="#2b3a33" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 18"/>
+  <path d="M890 300 L912 324 L882 334" fill="none" stroke="#2b3a33" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- plane -->
+  <g transform="translate(1010 300) rotate(-20)" fill="#2f6fb5">
+    <path d="M-90 0 Q-90 -12 -70 -12 L80 -12 Q100 -12 100 0 Q100 12 80 12 L-70 12 Q-90 12 -90 0 Z"/>
+    <path d="M-10 -10 L30 -75 L50 -75 L30 -10 Z"/>
+    <path d="M-10 10 L30 75 L50 75 L30 10 Z"/>
+    <path d="M-80 -8 L-95 -40 L-80 -40 L-60 -8 Z"/>
+  </g>
+  <text x="305" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b3a33">Subway lockers</text>
+  <text x="960" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b3a33">Same-day to ICN</text>
+</svg>

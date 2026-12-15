@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef5ee"/>
+      <stop offset="1" stop-color="#d3e6d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="92" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" font-size="50" font-weight="700" fill="#1f2d3d">ソウルで荷物を預ける方法</text>
+  <!-- lockers -->
+  <g transform="translate(90 160)">
+    <rect x="0" y="0" width="330" height="340" rx="14" fill="#5b6b7c"/>
+    <g fill="#e9eef2" stroke="#9fb0bf" stroke-width="3">
+      <rect x="18" y="18" width="92" height="92" rx="6"/><rect x="119" y="18" width="92" height="92" rx="6"/><rect x="220" y="18" width="92" height="92" rx="6"/>
+      <rect x="18" y="120" width="92" height="92" rx="6"/><rect x="119" y="120" width="92" height="92" rx="6"/><rect x="220" y="120" width="92" height="92" rx="6"/>
+      <rect x="18" y="222" width="143" height="100" rx="6"/><rect x="169" y="222" width="143" height="100" rx="6"/>
+    </g>
+    <g fill="#2f8f5b"><circle cx="96" cy="64" r="6"/><circle cx="197" cy="64" r="6"/><circle cx="147" cy="272" r="6"/></g>
+    <g transform="translate(232 128)">
+      <rect x="0" y="0" width="70" height="70" fill="#ffffff"/>
+      <g fill="#1f2d3d"><rect x="6" y="6" width="20" height="20"/><rect x="44" y="6" width="20" height="20"/><rect x="6" y="44" width="20" height="20"/><rect x="34" y="34" width="8" height="8"/><rect x="48" y="48" width="10" height="10"/><rect x="34" y="54" width="8" height="10"/></g>
+    </g>
+  </g>
+  <text x="255" y="555" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" font-size="28" font-weight="700" fill="#2b3a4d">駅ロッカー T-Locker</text>
+  <!-- suitcase -->
+  <g transform="translate(510 200)">
+    <rect x="45" y="0" width="70" height="34" rx="12" fill="none" stroke="#3a4a5c" stroke-width="10"/>
+    <rect x="0" y="28" width="160" height="250" rx="22" fill="#e0633a"/>
+    <rect x="34" y="28" width="12" height="250" fill="#c84f2a"/>
+    <rect x="114" y="28" width="12" height="250" fill="#c84f2a"/>
+    <circle cx="30" cy="292" r="14" fill="#3a4a5c"/><circle cx="130" cy="292" r="14" fill="#3a4a5c"/>
+  </g>
+  <text x="590" y="555" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" font-size="28" font-weight="700" fill="#2b3a4d">有人カウンター</text>
+  <!-- arrow -->
+  <path d="M720 330 H850" stroke="#2b3a4d" stroke-width="9" stroke-linecap="round" stroke-dasharray="4 22"/>
+  <path d="M835 308 L862 330 L835 352" fill="none" stroke="#2b3a4d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- airplane -->
+  <g transform="translate(990 330) rotate(-30)">
+    <path d="M-110 0 C-110 -16 -95 -20 -80 -20 L90 -20 C115 -20 130 -10 130 0 C130 10 115 20 90 20 L-80 20 C-95 20 -110 16 -110 0 Z" fill="#2f6fb5"/>
+    <path d="M10 -18 L-30 -110 L5 -110 L60 -18 Z" fill="#255c98"/>
+    <path d="M10 18 L-30 110 L5 110 L60 18 Z" fill="#255c98"/>
+    <path d="M-95 -16 L-115 -60 L-90 -60 L-65 -16 Z" fill="#255c98"/>
+  </g>
+  <text x="990" y="555" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" font-size="28" font-weight="700" fill="#2b3a4d">空港へ当日配送</text>
+</svg>

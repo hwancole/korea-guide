@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9c6e0"/>
+      <stop offset="0.65" stop-color="#d9e6f0"/>
+      <stop offset="1" stop-color="#eef3f6"/>
+    </linearGradient>
+    <pattern id="stones" width="40" height="20" patternUnits="userSpaceOnUse">
+      <rect width="40" height="20" fill="#b9ad9a"/>
+      <path d="M0 0.5 H40 M0 10.5 H40 M20 0 V10 M0 10 V20 M40 10 V20" stroke="#968a77" stroke-width="1.5" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="200" cy="140" r="55" fill="#fbfbf4" opacity="0.85"/>
+  <!-- distant hills -->
+  <path d="M0 330 Q200 230 420 300 T820 270 T1200 300 V630 H0 Z" fill="#9fb0b8" opacity="0.6"/>
+  <!-- ground / hill -->
+  <path d="M0 430 Q300 360 600 400 T1200 380 V630 H0 Z" fill="#8a9a6e"/>
+  <!-- winding wall -->
+  <path d="M-20 560 Q250 470 470 430 T900 360 T1220 330 L1220 370 Q1060 380 900 400 T480 470 T-20 600 Z" fill="url(#stones)" stroke="#7d7262" stroke-width="2"/>
+  <!-- crenellations along wall top -->
+  <path d="M-20 560 Q250 470 470 430 T900 360 T1220 330" fill="none" stroke="#6f6556" stroke-width="10" stroke-dasharray="18 10"/>
+  <!-- gate base -->
+  <g transform="translate(560 220)">
+    <rect x="0" y="120" width="260" height="110" fill="url(#stones)" stroke="#7d7262" stroke-width="2"/>
+    <path d="M100 230 V175 Q130 140 160 175 V230 Z" fill="#3e3a35"/>
+    <!-- lower pavilion -->
+    <rect x="20" y="85" width="220" height="35" fill="#8c2f2a"/>
+    <g fill="#3f6b5c"><rect x="30" y="88" width="8" height="30"/><rect x="80" y="88" width="8" height="30"/><rect x="126" y="88" width="8" height="30"/><rect x="172" y="88" width="8" height="30"/><rect x="222" y="88" width="8" height="30"/></g>
+    <path d="M-20 88 Q130 60 280 88 L250 70 Q130 52 10 70 Z" fill="#4a4643"/>
+    <!-- upper pavilion -->
+    <rect x="50" y="35" width="160" height="35" fill="#8c2f2a"/>
+    <path d="M15 38 Q130 8 245 38 L215 18 Q130 -2 45 18 Z" fill="#4a4643"/>
+  </g>
+  <!-- flags -->
+  <g>
+    <line x1="420" y1="440" x2="420" y2="380" stroke="#5a4a3a" stroke-width="3"/>
+    <path d="M420 380 L452 390 L420 400 Z" fill="#d9a33a"/>
+    <line x1="1000" y1="355" x2="1000" y2="300" stroke="#5a4a3a" stroke-width="3"/>
+    <path d="M1000 300 L1030 310 L1000 320 Z" fill="#3c6fa8"/>
+  </g>
+  <!-- bare trees -->
+  <g stroke="#5b4f45" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M150 600 V520 M150 550 L125 525 M150 540 L178 512"/>
+    <path d="M1080 560 V480 M1080 510 L1055 488 M1080 500 L1105 474"/>
+  </g>
+</svg>

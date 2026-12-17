@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f3b57"/>
+      <stop offset="1" stop-color="#36597a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="#2a4a68">
+    <rect x="40" y="380" width="90" height="250"/><rect x="140" y="320" width="70" height="310"/>
+    <rect x="220" y="420" width="110" height="210"/><rect x="340" y="350" width="60" height="280"/>
+    <rect x="800" y="360" width="80" height="270"/><rect x="890" y="300" width="70" height="330"/>
+    <rect x="970" y="400" width="100" height="230"/><rect x="1080" y="340" width="80" height="290"/>
+    <path d="M1012 400 L1012 250 L1020 250 L1020 400 Z"/><circle cx="1016" cy="245" r="10"/>
+  </g>
+  <g fill="#f4d35e" opacity="0.5">
+    <rect x="60" y="400" width="12" height="12"/><rect x="90" y="440" width="12" height="12"/>
+    <rect x="160" y="350" width="12" height="12"/><rect x="250" y="450" width="12" height="12"/>
+    <rect x="910" y="330" width="12" height="12"/><rect x="1000" y="430" width="12" height="12"/>
+    <rect x="1100" y="370" width="12" height="12"/><rect x="820" y="390" width="12" height="12"/>
+  </g>
+  <rect x="440" y="60" width="320" height="560" rx="40" fill="#0f1c2b"/>
+  <rect x="458" y="100" width="284" height="490" rx="18" fill="#f5f7fa"/>
+  <rect x="560" y="76" width="80" height="10" rx="5" fill="#2e3f52"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="480" y="125" width="240" height="135" rx="16" fill="#2f6fde"/>
+    <text x="600" y="205" font-size="64" fill="#ffffff">112</text>
+    <text x="600" y="243" font-size="22" fill="#dce7fb">POLICE</text>
+    <rect x="480" y="275" width="240" height="135" rx="16" fill="#e0443a"/>
+    <text x="600" y="355" font-size="64" fill="#ffffff">119</text>
+    <text x="600" y="393" font-size="22" fill="#fde0dd">AMBULANCE · FIRE</text>
+    <rect x="480" y="425" width="240" height="135" rx="16" fill="#1f9e74"/>
+    <text x="600" y="505" font-size="64" fill="#ffffff">1330</text>
+    <text x="600" y="543" font-size="22" fill="#d7f3e9">TRAVEL HELP</text>
+  </g>
+</svg>

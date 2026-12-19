@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dbfdc"/>
+      <stop offset="0.7" stop-color="#d6e4ef"/>
+      <stop offset="1" stop-color="#eef3f7"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d929a"/>
+      <stop offset="1" stop-color="#5f6670"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="980" cy="120" r="50" fill="#fbfbf3" opacity="0.85"/>
+  <!-- far ridge -->
+  <path d="M0 360 L90 300 L150 330 L230 250 L300 310 L380 230 L440 280 L520 200 L600 270 L680 215 L760 290 L850 240 L930 300 L1010 260 L1100 320 L1200 280 V630 H0 Z" fill="#a8b3c0" opacity="0.7"/>
+  <!-- main granite peaks -->
+  <path d="M120 470 L210 330 L250 370 L320 230 L360 290 L410 180 L455 260 L500 210 L560 320 L620 250 L700 400 L760 330 L840 450 V630 H120 Z" fill="url(#rock)"/>
+  <!-- snow caps -->
+  <g fill="#f6f8fb">
+    <path d="M320 230 L345 268 L330 262 L318 278 L300 266 Z"/>
+    <path d="M410 180 L440 232 L425 226 L410 244 L395 228 L382 238 Z"/>
+    <path d="M500 210 L530 255 L512 250 L500 264 L486 250 Z"/>
+    <path d="M620 250 L650 302 L632 296 L618 312 L604 296 Z"/>
+    <path d="M210 330 L232 360 L218 358 L205 372 L196 352 Z"/>
+  </g>
+  <!-- rock texture lines -->
+  <g stroke="#4f5660" stroke-width="3" fill="none" opacity="0.5">
+    <path d="M410 250 L400 330 M455 270 L470 360 M330 300 L320 380 M560 340 L545 420 M620 320 L640 400"/>
+  </g>
+  <!-- forest -->
+  <path d="M0 520 Q200 450 420 500 T820 470 T1200 480 V630 H0 Z" fill="#3f5e4a"/>
+  <g fill="#2f4a3a">
+    <path d="M60 520 l18 -50 l18 50 Z"/><path d="M110 510 l20 -60 l20 60 Z"/><path d="M180 515 l16 -46 l16 46 Z"/>
+    <path d="M880 490 l18 -54 l18 54 Z"/><path d="M940 500 l20 -60 l20 60 Z"/><path d="M1010 495 l16 -48 l16 48 Z"/><path d="M1080 500 l20 -58 l20 58 Z"/>
+  </g>
+  <path d="M0 590 Q300 545 600 575 T1200 560 V630 H0 Z" fill="#2c4636"/>
+  <!-- cable car line -->
+  <line x1="1200" y1="150" x2="560" y2="330" stroke="#2f2f33" stroke-width="3"/>
+  <line x1="1200" y1="160" x2="560" y2="340" stroke="#2f2f33" stroke-width="2" opacity="0.6"/>
+  <g transform="translate(860 238)">
+    <line x1="30" y1="-6" x2="30" y2="18" stroke="#2f2f33" stroke-width="4"/>
+    <rect x="0" y="18" width="62" height="48" rx="8" fill="#c8372d"/>
+    <rect x="8" y="26" width="20" height="16" rx="3" fill="#dfeaf2"/>
+    <rect x="34" y="26" width="20" height="16" rx="3" fill="#dfeaf2"/>
+    <rect x="0" y="54" width="62" height="6" fill="#9e2a22"/>
+  </g>
+</svg>

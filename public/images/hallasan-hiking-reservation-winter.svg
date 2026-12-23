@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fa9d1"/>
+      <stop offset="0.65" stop-color="#cfe0ee"/>
+      <stop offset="1" stop-color="#eef4f9"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e6edf4"/>
+      <stop offset="1" stop-color="#b9c8d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="190" cy="120" r="46" fill="#fffdf2" opacity="0.9"/>
+  <!-- distant sea line -->
+  <rect x="0" y="420" width="1200" height="30" fill="#9fbcd4" opacity="0.6"/>
+  <!-- Hallasan broad shield volcano -->
+  <path d="M-20 450 Q260 400 400 310 Q470 255 500 236 Q540 222 520 228 L700 228 Q690 226 720 240 Q760 262 820 310 Q960 400 1220 450 V630 H-20 Z" fill="url(#mtn)"/>
+  <!-- crater rim -->
+  <path d="M505 236 Q520 214 560 216 L640 216 Q690 216 715 236 Q610 246 505 236 Z" fill="#8c9cad"/>
+  <path d="M540 228 Q610 220 690 228" stroke="#6f8093" stroke-width="3" fill="none"/>
+  <!-- rock streaks on summit dome -->
+  <g stroke="#a7b6c5" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round">
+    <path d="M540 250 L500 300"/><path d="M610 252 L610 290"/><path d="M680 250 L720 300"/>
+  </g>
+  <!-- frosted forest belt -->
+  <path d="M-20 520 Q300 455 600 470 T1220 505 V630 H-20 Z" fill="#dfe8f0"/>
+  <g fill="#6f8a7c">
+    <path d="M70 515 l16 -46 l16 46 Z"/><path d="M120 505 l20 -58 l20 58 Z"/><path d="M185 500 l15 -44 l15 44 Z"/>
+    <path d="M240 492 l18 -52 l18 52 Z"/><path d="M300 488 l15 -42 l15 42 Z"/>
+    <path d="M860 495 l18 -52 l18 52 Z"/><path d="M920 500 l15 -44 l15 44 Z"/><path d="M975 505 l20 -58 l20 58 Z"/>
+    <path d="M1040 510 l16 -48 l16 48 Z"/><path d="M1100 515 l18 -52 l18 52 Z"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M86 469 l7 18 h-14 Z"/><path d="M140 447 l8 22 h-16 Z"/><path d="M200 456 l6 16 h-12 Z"/>
+    <path d="M258 440 l7 20 h-14 Z"/><path d="M315 446 l6 16 h-12 Z"/>
+    <path d="M878 443 l7 20 h-14 Z"/><path d="M935 456 l6 16 h-12 Z"/><path d="M995 447 l8 22 h-16 Z"/>
+    <path d="M1056 462 l7 18 h-14 Z"/><path d="M1118 463 l7 20 h-14 Z"/>
+  </g>
+  <!-- wooden boardwalk trail winding up -->
+  <path d="M600 630 C560 590 700 560 640 520 C590 488 690 460 640 420 C600 390 660 360 625 330" stroke="#9a6b43" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M600 630 C560 590 700 560 640 520 C590 488 690 460 640 420 C600 390 660 360 625 330" stroke="#c99a6b" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="4 10"/>
+  <!-- snowflakes -->
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="320" cy="90" r="4"/><circle cx="420" cy="140" r="3"/><circle cx="780" cy="80" r="4"/>
+    <circle cx="880" cy="150" r="3"/><circle cx="1010" cy="100" r="5"/><circle cx="1100" cy="190" r="3"/>
+    <circle cx="260" cy="210" r="3"/><circle cx="960" cy="240" r="4"/>
+  </g>
+</svg>

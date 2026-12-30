@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe0ef"/>
+      <stop offset="1" stop-color="#f4f7fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <!-- snow -->
+  <g fill="#ffffff">
+    <circle cx="80" cy="60" r="5"/><circle cx="210" cy="120" r="4"/><circle cx="350" cy="50" r="6"/>
+    <circle cx="520" cy="100" r="4"/><circle cx="700" cy="40" r="5"/><circle cx="860" cy="110" r="4"/>
+    <circle cx="1010" cy="60" r="6"/><circle cx="1140" cy="130" r="4"/><circle cx="140" cy="230" r="4"/>
+    <circle cx="1080" cy="250" r="5"/>
+  </g>
+  <!-- palace gate -->
+  <g>
+    <path d="M330 250 L870 250 L820 205 L380 205 Z" fill="#2f3a4a"/>
+    <path d="M300 262 Q600 230 900 262 L880 250 L320 250 Z" fill="#2f3a4a"/>
+    <path d="M330 247 Q600 225 870 247" stroke="#ffffff" stroke-width="6" fill="none"/>
+    <rect x="370" y="262" width="460" height="28" fill="#2e7d6b"/>
+    <rect x="390" y="290" width="420" height="190" fill="#b3412f"/>
+    <rect x="540" y="340" width="120" height="140" rx="60" fill="#5a2a22"/>
+    <rect x="415" y="290" width="22" height="190" fill="#8f3324"/>
+    <rect x="763" y="290" width="22" height="190" fill="#8f3324"/>
+    <rect x="360" y="480" width="480" height="24" fill="#d9d3c7"/>
+  </g>
+  <!-- lanterns -->
+  <g>
+    <line x1="250" y1="0" x2="250" y2="150" stroke="#555" stroke-width="3"/>
+    <ellipse cx="250" cy="185" rx="34" ry="42" fill="#d62f2f"/>
+    <rect x="236" y="138" width="28" height="10" fill="#e8b341"/>
+    <rect x="236" y="222" width="28" height="10" fill="#e8b341"/>
+    <line x1="950" y1="0" x2="950" y2="150" stroke="#555" stroke-width="3"/>
+    <ellipse cx="950" cy="185" rx="34" ry="42" fill="#d62f2f"/>
+    <rect x="936" y="138" width="28" height="10" fill="#e8b341"/>
+    <rect x="936" y="222" width="28" height="10" fill="#e8b341"/>
+  </g>
+  <!-- tteokguk bowl -->
+  <g>
+    <ellipse cx="180" cy="470" rx="110" ry="26" fill="#f6efe1"/>
+    <path d="M70 470 Q180 580 290 470 Z" fill="#3b5b8c"/>
+    <ellipse cx="150" cy="468" rx="22" ry="10" fill="#ffffff" stroke="#e2dccd" stroke-width="2"/>
+    <ellipse cx="200" cy="472" rx="22" ry="10" fill="#ffffff" stroke="#e2dccd" stroke-width="2"/>
+    <ellipse cx="178" cy="460" rx="20" ry="9" fill="#ffffff" stroke="#e2dccd" stroke-width="2"/>
+    <rect x="160" y="452" width="30" height="5" fill="#f2c94c"/>
+  </g>
+  <!-- yut sticks -->
+  <g transform="translate(960 400)">
+    <rect x="0" y="0" width="22" height="130" rx="11" fill="#c8955a" transform="rotate(-18)"/>
+    <rect x="40" y="0" width="22" height="130" rx="11" fill="#c8955a" transform="rotate(-6)"/>
+    <rect x="80" y="0" width="22" height="130" rx="11" fill="#e3c08f" transform="rotate(6)"/>
+    <rect x="120" y="0" width="22" height="130" rx="11" fill="#c8955a" transform="rotate(18)"/>
+  </g>
+  <!-- title -->
+  <rect x="0" y="540" width="1200" height="90" fill="#2f3a4a"/>
+  <text x="600" y="600" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" font-size="44" font-weight="700" fill="#ffffff">韓国の旧正月（ソルラル）2027　2月6日〜9日</text>
+</svg>
